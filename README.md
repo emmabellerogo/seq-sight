@@ -17,6 +17,7 @@
 
 Built for CST-435 at Grand Canyon University. Status: implemented and deployed, with CI passing.
 
+> **Live demo status:** the Supabase database is paused to stay within the free plan, so forecasts and history won't load until it is restored. The results below are from the working deployment.
 
 ## Model comparison
 
